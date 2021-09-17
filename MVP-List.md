@@ -1,4 +1,5 @@
-Welcome to the YepYelp wiki!
+# MVP LIST
+YepYelp, a clone of Yelp, connects people with local businesses and allows users to publicly share reviews about a business.
 
 ### 1. Hosting on Heroku (09/19/2021, 0.5 days)
 
@@ -24,10 +25,9 @@ Welcome to the YepYelp wiki!
 
 ### 7. Production README (09/28, 1 day)
 
+***
+
 ### BONUS
 ### 8. Reaction
 * Logged in Yelp users can react (useful, funny, cool) to reviews
-
-
-
 
