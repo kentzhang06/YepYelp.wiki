@@ -1,1 +1,22 @@
-routes and components
+* `/`
+  * `Splash`
+* `/login`
+  * `SessionForm`
+* `/signup`
+  * `SessionForm`
+* `/users/:userId`
+  * `ProfileComponent`
+  * `ReviewIndex`
+    * `ReviewIndexItem`
+* `/feed`
+  * `BusinessIndex`
+    * `BusinessIndexItem`
+* `/businesses`
+  * `BusinessIndexComponent`
+* `/businesses/:businessId`
+  * `BusinessComponent`
+  * `ReviewIndex`
+    * `ReviewIndexItem`
+  * `ReviewForm`
+* `/businesses/:businessId/review/edit`
+  * `ReviewForm`
