@@ -2,6 +2,8 @@ Welcome to the YepYelp wiki!
 
 # YepYelp Proposal
 
+[YepYelp Live](https://yepyelp.herokuapp.com/#/)
+
 + [MVP List](https://github.com/kentzhang06/YepYelp/wiki/MVP-List)
 + [Schema](https://github.com/kentzhang06/YepYelp/wiki/Database-Schema)
 + [Sample State](https://github.com/kentzhang06/YepYelp/wiki/Sample-State)
